@@ -77,3 +77,5 @@ print("P-value BP:", bp[1])
 #  Paso 21: QQ plot
 stats.probplot(res, dist="norm", plot=plt)
 plt.show()
+
+#hola
